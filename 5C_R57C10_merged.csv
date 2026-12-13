@@ -1,0 +1,925 @@
+﻿time,Microbes,Genotype,event,censor
+0,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+4,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+7,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+10,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+11,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+14,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+18,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+21,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+23,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+25,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+28,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+31,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+32,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+35,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+37,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+39,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+42,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+44,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+46,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+49,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+52,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+53,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+56,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,3,0
+58,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+60,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,3,0
+63,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,2,0
+65,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,4,0
+67,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,3,0
+69,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,5,0
+71,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,5,0
+74,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,21,0
+77,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,23,0
+79,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,6,0
+81,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,5,0
+83,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,7,0
+0,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+4,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+7,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+10,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+11,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+14,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+18,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+21,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+23,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+25,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+28,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+31,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+32,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+35,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+37,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+39,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+42,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+44,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+46,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+49,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+52,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+53,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+56,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,2,0
+58,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+60,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,4,0
+63,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,4,0
+65,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,4,0
+67,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,10,0
+69,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,10,0
+71,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,15,0
+74,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,21,0
+77,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,6,0
+79,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,2,0
+81,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+83,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,8,0
+0,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+4,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+7,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+10,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+11,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+14,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+18,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+21,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+23,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+25,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+28,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+31,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+32,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+35,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+37,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+39,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+42,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+44,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+46,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+49,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+52,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+53,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+56,AX,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+58,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+60,AX,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+63,AX,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+65,AX,R57C10-Gal80/+;Tk-Gal4/+;,5,0
+67,AX,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+69,AX,R57C10-Gal80/+;Tk-Gal4/+;,7,0
+71,AX,R57C10-Gal80/+;Tk-Gal4/+;,6,0
+74,AX,R57C10-Gal80/+;Tk-Gal4/+;,20,0
+77,AX,R57C10-Gal80/+;Tk-Gal4/+;,13,0
+79,AX,R57C10-Gal80/+;Tk-Gal4/+;,5,0
+81,AX,R57C10-Gal80/+;Tk-Gal4/+;,13,0
+83,AX,R57C10-Gal80/+;Tk-Gal4/+;,2,0
+0,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+4,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+7,AP,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+10,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+11,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+14,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+18,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+21,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+23,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+25,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+28,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+31,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+32,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+35,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+37,AP,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+39,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+42,AP,R57C10-Gal80/+;Tk-Gal4/+;,2,0
+44,AP,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+46,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+49,AP,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+52,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+53,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+56,AP,R57C10-Gal80/+;Tk-Gal4/+;,5,0
+58,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+60,AP,R57C10-Gal80/+;Tk-Gal4/+;,4,0
+63,AP,R57C10-Gal80/+;Tk-Gal4/+;,7,0
+65,AP,R57C10-Gal80/+;Tk-Gal4/+;,10,0
+67,AP,R57C10-Gal80/+;Tk-Gal4/+;,4,0
+69,AP,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+71,AP,R57C10-Gal80/+;Tk-Gal4/+;,4,0
+74,AP,R57C10-Gal80/+;Tk-Gal4/+;,9,0
+77,AP,R57C10-Gal80/+;Tk-Gal4/+;,8,0
+79,AP,R57C10-Gal80/+;Tk-Gal4/+;,6,0
+81,AP,R57C10-Gal80/+;Tk-Gal4/+;,2,0
+83,AP,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+0,AX,;;Tk-RNAi/+,0,0
+4,AX,;;Tk-RNAi/+,0,0
+7,AX,;;Tk-RNAi/+,0,0
+10,AX,;;Tk-RNAi/+,0,0
+11,AX,;;Tk-RNAi/+,0,0
+14,AX,;;Tk-RNAi/+,0,0
+18,AX,;;Tk-RNAi/+,0,0
+21,AX,;;Tk-RNAi/+,0,0
+23,AX,;;Tk-RNAi/+,0,0
+25,AX,;;Tk-RNAi/+,0,0
+28,AX,;;Tk-RNAi/+,0,0
+31,AX,;;Tk-RNAi/+,0,0
+32,AX,;;Tk-RNAi/+,0,0
+35,AX,;;Tk-RNAi/+,0,0
+37,AX,;;Tk-RNAi/+,1,0
+39,AX,;;Tk-RNAi/+,0,0
+42,AX,;;Tk-RNAi/+,1,0
+44,AX,;;Tk-RNAi/+,0,0
+46,AX,;;Tk-RNAi/+,0,0
+49,AX,;;Tk-RNAi/+,0,0
+52,AX,;;Tk-RNAi/+,1,0
+53,AX,;;Tk-RNAi/+,3,0
+56,AX,;;Tk-RNAi/+,1,0
+58,AX,;;Tk-RNAi/+,0,0
+60,AX,;;Tk-RNAi/+,4,0
+63,AX,;;Tk-RNAi/+,6,0
+65,AX,;;Tk-RNAi/+,7,0
+67,AX,;;Tk-RNAi/+,1,0
+69,AX,;;Tk-RNAi/+,9,0
+71,AX,;;Tk-RNAi/+,9,0
+74,AX,;;Tk-RNAi/+,14,0
+77,AX,;;Tk-RNAi/+,11,0
+79,AX,;;Tk-RNAi/+,4,0
+81,AX,;;Tk-RNAi/+,8,0
+83,AX,;;Tk-RNAi/+,8,0
+0,AP,;;Tk-RNAi/+,0,0
+4,AP,;;Tk-RNAi/+,0,0
+7,AP,;;Tk-RNAi/+,1,0
+10,AP,;;Tk-RNAi/+,0,0
+11,AP,;;Tk-RNAi/+,0,0
+14,AP,;;Tk-RNAi/+,0,0
+18,AP,;;Tk-RNAi/+,1,0
+21,AP,;;Tk-RNAi/+,0,0
+23,AP,;;Tk-RNAi/+,0,0
+25,AP,;;Tk-RNAi/+,1,0
+28,AP,;;Tk-RNAi/+,0,0
+31,AP,;;Tk-RNAi/+,0,0
+32,AP,;;Tk-RNAi/+,0,0
+35,AP,;;Tk-RNAi/+,0,0
+37,AP,;;Tk-RNAi/+,0,0
+39,AP,;;Tk-RNAi/+,0,0
+42,AP,;;Tk-RNAi/+,1,0
+44,AP,;;Tk-RNAi/+,0,0
+46,AP,;;Tk-RNAi/+,1,0
+49,AP,;;Tk-RNAi/+,4,0
+52,AP,;;Tk-RNAi/+,5,0
+53,AP,;;Tk-RNAi/+,2,0
+56,AP,;;Tk-RNAi/+,3,0
+58,AP,;;Tk-RNAi/+,0,0
+60,AP,;;Tk-RNAi/+,6,0
+63,AP,;;Tk-RNAi/+,2,0
+65,AP,;;Tk-RNAi/+,4,0
+67,AP,;;Tk-RNAi/+,3,0
+69,AP,;;Tk-RNAi/+,4,0
+71,AP,;;Tk-RNAi/+,6,0
+74,AP,;;Tk-RNAi/+,7,0
+77,AP,;;Tk-RNAi/+,3,0
+79,AP,;;Tk-RNAi/+,2,0
+81,AP,;;Tk-RNAi/+,0,0
+83,AP,;;Tk-RNAi/+,3,0
+0,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+4,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+7,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+10,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+11,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+14,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+18,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+21,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+23,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+25,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+28,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+31,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+32,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+35,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+37,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+39,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+42,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+44,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+46,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+49,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+52,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+53,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,1
+56,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+58,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+60,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+63,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+65,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+67,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+69,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+71,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+74,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+77,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+79,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+81,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+83,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+0,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+4,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+7,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+10,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+11,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+14,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+18,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+21,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,2,1
+23,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+25,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+28,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+31,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+32,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+35,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+37,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+39,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+42,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+44,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+46,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+49,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+52,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+53,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+56,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+58,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+60,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+63,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+65,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+67,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+69,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+71,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+74,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+77,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+79,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+81,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+83,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+0,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+4,AX,R57C10-Gal80/+;Tk-Gal4/+;,2,1
+7,AX,R57C10-Gal80/+;Tk-Gal4/+;,1,1
+10,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+11,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+14,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+18,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+21,AX,R57C10-Gal80/+;Tk-Gal4/+;,1,1
+23,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+25,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+28,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+31,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+32,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+35,AX,R57C10-Gal80/+;Tk-Gal4/+;,2,1
+37,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+39,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+42,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+44,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+46,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+49,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+52,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+53,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+56,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+58,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+60,AX,R57C10-Gal80/+;Tk-Gal4/+;,1,1
+63,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+65,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+67,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+69,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+71,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+74,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+77,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+79,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+81,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+83,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+0,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+4,AP,R57C10-Gal80/+;Tk-Gal4/+;,6,1
+7,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+10,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+11,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+14,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+18,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+21,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+23,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+25,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+28,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+31,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+32,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+35,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+37,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+39,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+42,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+44,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+46,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+49,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+52,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+53,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+56,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+58,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+60,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+63,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+65,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+67,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+69,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+71,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+74,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+77,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+79,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+81,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+83,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+0,AX,;;Tk-RNAi/+,0,1
+4,AX,;;Tk-RNAi/+,1,1
+7,AX,;;Tk-RNAi/+,0,1
+10,AX,;;Tk-RNAi/+,0,1
+11,AX,;;Tk-RNAi/+,0,1
+14,AX,;;Tk-RNAi/+,0,1
+18,AX,;;Tk-RNAi/+,0,1
+21,AX,;;Tk-RNAi/+,0,1
+23,AX,;;Tk-RNAi/+,0,1
+25,AX,;;Tk-RNAi/+,0,1
+28,AX,;;Tk-RNAi/+,0,1
+31,AX,;;Tk-RNAi/+,0,1
+32,AX,;;Tk-RNAi/+,0,1
+35,AX,;;Tk-RNAi/+,0,1
+37,AX,;;Tk-RNAi/+,0,1
+39,AX,;;Tk-RNAi/+,0,1
+42,AX,;;Tk-RNAi/+,0,1
+44,AX,;;Tk-RNAi/+,0,1
+46,AX,;;Tk-RNAi/+,0,1
+49,AX,;;Tk-RNAi/+,0,1
+52,AX,;;Tk-RNAi/+,0,1
+53,AX,;;Tk-RNAi/+,0,1
+56,AX,;;Tk-RNAi/+,0,1
+58,AX,;;Tk-RNAi/+,0,1
+60,AX,;;Tk-RNAi/+,1,1
+63,AX,;;Tk-RNAi/+,0,1
+65,AX,;;Tk-RNAi/+,0,1
+67,AX,;;Tk-RNAi/+,0,1
+69,AX,;;Tk-RNAi/+,0,1
+71,AX,;;Tk-RNAi/+,0,1
+74,AX,;;Tk-RNAi/+,0,1
+77,AX,;;Tk-RNAi/+,0,1
+79,AX,;;Tk-RNAi/+,0,1
+81,AX,;;Tk-RNAi/+,0,1
+83,AX,;;Tk-RNAi/+,0,1
+0,AP,;;Tk-RNAi/+,0,1
+4,AP,;;Tk-RNAi/+,15,1
+7,AP,;;Tk-RNAi/+,0,1
+10,AP,;;Tk-RNAi/+,1,1
+11,AP,;;Tk-RNAi/+,0,1
+14,AP,;;Tk-RNAi/+,0,1
+18,AP,;;Tk-RNAi/+,0,1
+21,AP,;;Tk-RNAi/+,0,1
+23,AP,;;Tk-RNAi/+,0,1
+25,AP,;;Tk-RNAi/+,0,1
+28,AP,;;Tk-RNAi/+,0,1
+31,AP,;;Tk-RNAi/+,0,1
+32,AP,;;Tk-RNAi/+,0,1
+35,AP,;;Tk-RNAi/+,0,1
+37,AP,;;Tk-RNAi/+,0,1
+39,AP,;;Tk-RNAi/+,0,1
+42,AP,;;Tk-RNAi/+,0,1
+44,AP,;;Tk-RNAi/+,0,1
+46,AP,;;Tk-RNAi/+,0,1
+49,AP,;;Tk-RNAi/+,0,1
+52,AP,;;Tk-RNAi/+,0,1
+53,AP,;;Tk-RNAi/+,0,1
+56,AP,;;Tk-RNAi/+,0,1
+58,AP,;;Tk-RNAi/+,0,1
+60,AP,;;Tk-RNAi/+,0,1
+63,AP,;;Tk-RNAi/+,0,1
+65,AP,;;Tk-RNAi/+,0,1
+67,AP,;;Tk-RNAi/+,0,1
+69,AP,;;Tk-RNAi/+,0,1
+71,AP,;;Tk-RNAi/+,0,1
+74,AP,;;Tk-RNAi/+,0,1
+77,AP,;;Tk-RNAi/+,0,1
+79,AP,;;Tk-RNAi/+,0,1
+81,AP,;;Tk-RNAi/+,0,1
+83,AP,;;Tk-RNAi/+,0,1
+0,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+2,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+4,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+6,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+8,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+10,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+12,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+15,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+18,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+20,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+22,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+25,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+27,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+29,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+32,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+34,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+36,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+39,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+41,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+43,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+46,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+48,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+50,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+53,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+55,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,3,0
+57,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+60,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+62,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+64,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,4,0
+67,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+69,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,3,0
+71,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+73,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,2,0
+75,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+78,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,3,0
+81,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,10,0
+83,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,2,0
+85,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,3,0
+88,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,2,0
+90,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,2,0
+92,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,6,0
+94,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+0,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+2,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+4,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+6,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+8,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+10,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+12,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+15,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+18,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+20,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+22,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+25,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+27,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+29,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+32,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+34,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+36,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+39,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+41,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+43,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,3,0
+46,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+48,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+50,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,4,0
+53,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+55,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,4,0
+57,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+60,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+62,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+64,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,3,0
+67,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,2,0
+69,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,2,0
+71,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,2,0
+73,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,4,0
+75,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+78,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+81,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+83,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+85,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,3,0
+88,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+90,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,0
+92,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,8,0
+94,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,1,0
+0,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+2,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+4,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+6,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+8,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+10,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+12,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+15,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+18,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+20,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+22,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+25,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+27,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+29,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+32,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+34,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+36,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+39,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+41,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+43,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+46,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+48,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+50,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+53,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+55,AX,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+57,AX,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+60,AX,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+62,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+64,AX,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+67,AX,R57C10-Gal80/+;Tk-Gal4/+;,4,0
+69,AX,R57C10-Gal80/+;Tk-Gal4/+;,5,0
+71,AX,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+73,AX,R57C10-Gal80/+;Tk-Gal4/+;,8,0
+75,AX,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+78,AX,R57C10-Gal80/+;Tk-Gal4/+;,2,0
+81,AX,R57C10-Gal80/+;Tk-Gal4/+;,10,0
+83,AX,R57C10-Gal80/+;Tk-Gal4/+;,5,0
+85,AX,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+88,AX,R57C10-Gal80/+;Tk-Gal4/+;,2,0
+90,AX,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+92,AX,R57C10-Gal80/+;Tk-Gal4/+;,6,0
+94,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+0,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+2,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+4,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+6,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+8,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+10,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+12,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+15,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+18,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+20,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+22,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+25,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+27,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+29,AP,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+32,AP,R57C10-Gal80/+;Tk-Gal4/+;,2,0
+34,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+36,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+39,AP,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+41,AP,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+43,AP,R57C10-Gal80/+;Tk-Gal4/+;,2,0
+46,AP,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+48,AP,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+50,AP,R57C10-Gal80/+;Tk-Gal4/+;,5,0
+53,AP,R57C10-Gal80/+;Tk-Gal4/+;,5,0
+55,AP,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+57,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+60,AP,R57C10-Gal80/+;Tk-Gal4/+;,4,0
+62,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+64,AP,R57C10-Gal80/+;Tk-Gal4/+;,4,0
+67,AP,R57C10-Gal80/+;Tk-Gal4/+;,4,0
+69,AP,R57C10-Gal80/+;Tk-Gal4/+;,4,0
+71,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+73,AP,R57C10-Gal80/+;Tk-Gal4/+;,1,0
+75,AP,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+78,AP,R57C10-Gal80/+;Tk-Gal4/+;,3,0
+81,AP,R57C10-Gal80/+;Tk-Gal4/+;,4,0
+83,AP,R57C10-Gal80/+;Tk-Gal4/+;,4,0
+85,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+88,AP,R57C10-Gal80/+;Tk-Gal4/+;,2,0
+90,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+92,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+94,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,0
+0,AX,;;Tk-RNAi/+,0,0
+2,AX,;;Tk-RNAi/+,0,0
+4,AX,;;Tk-RNAi/+,0,0
+6,AX,;;Tk-RNAi/+,0,0
+8,AX,;;Tk-RNAi/+,0,0
+10,AX,;;Tk-RNAi/+,0,0
+12,AX,;;Tk-RNAi/+,0,0
+15,AX,;;Tk-RNAi/+,0,0
+18,AX,;;Tk-RNAi/+,0,0
+20,AX,;;Tk-RNAi/+,0,0
+22,AX,;;Tk-RNAi/+,0,0
+25,AX,;;Tk-RNAi/+,0,0
+27,AX,;;Tk-RNAi/+,0,0
+29,AX,;;Tk-RNAi/+,0,0
+32,AX,;;Tk-RNAi/+,0,0
+34,AX,;;Tk-RNAi/+,0,0
+36,AX,;;Tk-RNAi/+,0,0
+39,AX,;;Tk-RNAi/+,0,0
+41,AX,;;Tk-RNAi/+,0,0
+43,AX,;;Tk-RNAi/+,0,0
+46,AX,;;Tk-RNAi/+,0,0
+48,AX,;;Tk-RNAi/+,2,0
+50,AX,;;Tk-RNAi/+,2,0
+53,AX,;;Tk-RNAi/+,0,0
+55,AX,;;Tk-RNAi/+,11,0
+57,AX,;;Tk-RNAi/+,0,0
+60,AX,;;Tk-RNAi/+,1,0
+62,AX,;;Tk-RNAi/+,0,0
+64,AX,;;Tk-RNAi/+,9,0
+67,AX,;;Tk-RNAi/+,4,0
+69,AX,;;Tk-RNAi/+,0,0
+71,AX,;;Tk-RNAi/+,3,0
+73,AX,;;Tk-RNAi/+,3,0
+75,AX,;;Tk-RNAi/+,3,0
+78,AX,;;Tk-RNAi/+,1,0
+81,AX,;;Tk-RNAi/+,3,0
+83,AX,;;Tk-RNAi/+,1,0
+85,AX,;;Tk-RNAi/+,0,0
+88,AX,;;Tk-RNAi/+,0,0
+90,AX,;;Tk-RNAi/+,0,0
+92,AX,;;Tk-RNAi/+,10,0
+94,AX,;;Tk-RNAi/+,5,0
+0,AP,;;Tk-RNAi/+,0,0
+2,AP,;;Tk-RNAi/+,0,0
+4,AP,;;Tk-RNAi/+,0,0
+6,AP,;;Tk-RNAi/+,0,0
+8,AP,;;Tk-RNAi/+,0,0
+10,AP,;;Tk-RNAi/+,0,0
+12,AP,;;Tk-RNAi/+,0,0
+15,AP,;;Tk-RNAi/+,0,0
+18,AP,;;Tk-RNAi/+,0,0
+20,AP,;;Tk-RNAi/+,0,0
+22,AP,;;Tk-RNAi/+,0,0
+25,AP,;;Tk-RNAi/+,0,0
+27,AP,;;Tk-RNAi/+,0,0
+29,AP,;;Tk-RNAi/+,0,0
+32,AP,;;Tk-RNAi/+,0,0
+34,AP,;;Tk-RNAi/+,0,0
+36,AP,;;Tk-RNAi/+,1,0
+39,AP,;;Tk-RNAi/+,4,0
+41,AP,;;Tk-RNAi/+,4,0
+43,AP,;;Tk-RNAi/+,3,0
+46,AP,;;Tk-RNAi/+,5,0
+48,AP,;;Tk-RNAi/+,5,0
+50,AP,;;Tk-RNAi/+,5,0
+53,AP,;;Tk-RNAi/+,4,0
+55,AP,;;Tk-RNAi/+,3,0
+57,AP,;;Tk-RNAi/+,2,0
+60,AP,;;Tk-RNAi/+,3,0
+62,AP,;;Tk-RNAi/+,0,0
+64,AP,;;Tk-RNAi/+,5,0
+67,AP,;;Tk-RNAi/+,4,0
+69,AP,;;Tk-RNAi/+,2,0
+71,AP,;;Tk-RNAi/+,2,0
+73,AP,;;Tk-RNAi/+,3,0
+75,AP,;;Tk-RNAi/+,2,0
+78,AP,;;Tk-RNAi/+,0,0
+81,AP,;;Tk-RNAi/+,1,0
+83,AP,;;Tk-RNAi/+,2,0
+85,AP,;;Tk-RNAi/+,0,0
+88,AP,;;Tk-RNAi/+,0,0
+90,AP,;;Tk-RNAi/+,0,0
+92,AP,;;Tk-RNAi/+,0,0
+94,AP,;;Tk-RNAi/+,0,0
+0,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+2,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+4,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+6,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+8,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+10,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+12,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+15,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+18,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+20,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+22,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+25,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+27,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+29,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+32,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+34,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+36,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+39,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+41,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+43,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+46,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+48,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+50,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+53,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+55,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+57,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+60,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+62,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+64,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+67,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+69,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+71,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+73,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+75,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+78,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+81,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+83,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+85,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+88,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+90,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+92,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+94,AX,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+0,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+2,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+4,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+6,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+8,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+10,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+12,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+15,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+18,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+20,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+22,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+25,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+27,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+29,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+32,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+34,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+36,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+39,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+41,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+43,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+46,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+48,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+50,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+53,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+55,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+57,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+60,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+62,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+64,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+67,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+69,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+71,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+73,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+75,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+78,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+81,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+83,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+85,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+88,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+90,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+92,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+94,AP,R57C10-Gal80;Tk-Gal4;Tk-RNAi ,0,1
+0,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+2,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+4,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+6,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+8,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+10,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+12,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+15,AX,R57C10-Gal80/+;Tk-Gal4/+;,1,1
+18,AX,R57C10-Gal80/+;Tk-Gal4/+;,1,1
+20,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+22,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+25,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+27,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+29,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+32,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+34,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+36,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+39,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+41,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+43,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+46,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+48,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+50,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+53,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+55,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+57,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+60,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+62,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+64,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+67,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+69,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+71,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+73,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+75,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+78,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+81,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+83,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+85,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+88,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+90,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+92,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+94,AX,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+0,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+2,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+4,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+6,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+8,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+10,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+12,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+15,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+18,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+20,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+22,AP,R57C10-Gal80/+;Tk-Gal4/+;,5,1
+25,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+27,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+29,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+32,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+34,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+36,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+39,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+41,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+43,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+46,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+48,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+50,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+53,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+55,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+57,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+60,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+62,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+64,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+67,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+69,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+71,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+73,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+75,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+78,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+81,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+83,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+85,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+88,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+90,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+92,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+94,AP,R57C10-Gal80/+;Tk-Gal4/+;,0,1
+0,AX,;;Tk-RNAi/+,0,1
+2,AX,;;Tk-RNAi/+,0,1
+4,AX,;;Tk-RNAi/+,0,1
+6,AX,;;Tk-RNAi/+,0,1
+8,AX,;;Tk-RNAi/+,0,1
+10,AX,;;Tk-RNAi/+,0,1
+12,AX,;;Tk-RNAi/+,0,1
+15,AX,;;Tk-RNAi/+,0,1
+18,AX,;;Tk-RNAi/+,0,1
+20,AX,;;Tk-RNAi/+,0,1
+22,AX,;;Tk-RNAi/+,1,1
+25,AX,;;Tk-RNAi/+,0,1
+27,AX,;;Tk-RNAi/+,0,1
+29,AX,;;Tk-RNAi/+,0,1
+32,AX,;;Tk-RNAi/+,0,1
+34,AX,;;Tk-RNAi/+,0,1
+36,AX,;;Tk-RNAi/+,0,1
+39,AX,;;Tk-RNAi/+,0,1
+41,AX,;;Tk-RNAi/+,0,1
+43,AX,;;Tk-RNAi/+,0,1
+46,AX,;;Tk-RNAi/+,0,1
+48,AX,;;Tk-RNAi/+,0,1
+50,AX,;;Tk-RNAi/+,0,1
+53,AX,;;Tk-RNAi/+,0,1
+55,AX,;;Tk-RNAi/+,0,1
+57,AX,;;Tk-RNAi/+,0,1
+60,AX,;;Tk-RNAi/+,0,1
+62,AX,;;Tk-RNAi/+,0,1
+64,AX,;;Tk-RNAi/+,0,1
+67,AX,;;Tk-RNAi/+,0,1
+69,AX,;;Tk-RNAi/+,0,1
+71,AX,;;Tk-RNAi/+,0,1
+73,AX,;;Tk-RNAi/+,0,1
+75,AX,;;Tk-RNAi/+,1,1
+78,AX,;;Tk-RNAi/+,0,1
+81,AX,;;Tk-RNAi/+,0,1
+83,AX,;;Tk-RNAi/+,0,1
+85,AX,;;Tk-RNAi/+,0,1
+88,AX,;;Tk-RNAi/+,0,1
+90,AX,;;Tk-RNAi/+,0,1
+92,AX,;;Tk-RNAi/+,0,1
+94,AX,;;Tk-RNAi/+,0,1
+0,AP,;;Tk-RNAi/+,0,1
+2,AP,;;Tk-RNAi/+,0,1
+4,AP,;;Tk-RNAi/+,0,1
+6,AP,;;Tk-RNAi/+,0,1
+8,AP,;;Tk-RNAi/+,0,1
+10,AP,;;Tk-RNAi/+,0,1
+12,AP,;;Tk-RNAi/+,0,1
+15,AP,;;Tk-RNAi/+,0,1
+18,AP,;;Tk-RNAi/+,0,1
+20,AP,;;Tk-RNAi/+,0,1
+22,AP,;;Tk-RNAi/+,0,1
+25,AP,;;Tk-RNAi/+,0,1
+27,AP,;;Tk-RNAi/+,0,1
+29,AP,;;Tk-RNAi/+,0,1
+32,AP,;;Tk-RNAi/+,0,1
+34,AP,;;Tk-RNAi/+,0,1
+36,AP,;;Tk-RNAi/+,0,1
+39,AP,;;Tk-RNAi/+,0,1
+41,AP,;;Tk-RNAi/+,0,1
+43,AP,;;Tk-RNAi/+,0,1
+46,AP,;;Tk-RNAi/+,0,1
+48,AP,;;Tk-RNAi/+,0,1
+50,AP,;;Tk-RNAi/+,0,1
+53,AP,;;Tk-RNAi/+,0,1
+55,AP,;;Tk-RNAi/+,0,1
+57,AP,;;Tk-RNAi/+,0,1
+60,AP,;;Tk-RNAi/+,0,1
+62,AP,;;Tk-RNAi/+,0,1
+64,AP,;;Tk-RNAi/+,0,1
+67,AP,;;Tk-RNAi/+,0,1
+69,AP,;;Tk-RNAi/+,0,1
+71,AP,;;Tk-RNAi/+,0,1
+73,AP,;;Tk-RNAi/+,0,1
+75,AP,;;Tk-RNAi/+,0,1
+78,AP,;;Tk-RNAi/+,0,1
+81,AP,;;Tk-RNAi/+,0,1
+83,AP,;;Tk-RNAi/+,0,1
+85,AP,;;Tk-RNAi/+,0,1
+88,AP,;;Tk-RNAi/+,0,1
+90,AP,;;Tk-RNAi/+,0,1
+92,AP,;;Tk-RNAi/+,0,1
+94,AP,;;Tk-RNAi/+,0,1

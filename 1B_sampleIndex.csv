@@ -1,0 +1,13 @@
+﻿sex,point_shape,point_colour,microbiota,folder
+f,16,red,ax,female_axenic_1
+f,16,red,ax,female_axenic_2
+f,16,red,ax,female_axenic_3
+f,16,blue,gn,female_gnoto_1
+f,16,blue,gn,female_gnoto_2
+f,16,blue,gn,female_gnoto_3
+m,16,red,ax,male_axenic_1
+m,16,red,ax,male_axenic_2
+m,16,red,ax,male_axenic_3
+m,16,blue,gn,male_gnoto_1
+m,16,blue,gn,male_gnoto_2
+m,16,blue,gn,male_gnoto_3
